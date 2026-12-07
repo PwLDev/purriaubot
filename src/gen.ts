@@ -60,7 +60,15 @@ export function getThread(
     ];
 
     // Update system information
-    const date = new Date().toLocaleString(undefined, { timeZoneName: "short" });
+    const date = new Date().toLocaleString(undefined, {
+        weekday: "long",
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        timeZoneName: "short",
+    });
     thread[1] = {
         role: "user",
         content: `<SYSTEM INFO>\nCurrent date/time: ${date}\nWeather: ${currentWeather}`,
