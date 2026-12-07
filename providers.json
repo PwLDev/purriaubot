@@ -1,0 +1,15 @@
+{
+    "oxalpha": {
+        "url": "https://g4f.space/api/pa:e42eaf88",
+        "text": "z-ai/glm-5.3-flash"
+    },
+    "g4f": {
+        "url": "https://g4f.space/v1",
+        "text": "srv_mwvnwe1m0ddf970d82ac:z-ai/glm-5.3-flash"
+    },
+    "pollinations": {
+        "url": "https://gen.pollinations.ai/v1",
+        "text": "z-ai/glm-5.3-flash",
+        "image": "tongyi-mai/z-image-turbo"
+    }
+}
